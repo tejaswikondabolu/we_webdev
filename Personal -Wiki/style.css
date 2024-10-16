@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+nav {
+    margin-bottom: 20px;
+}
+
+#toc-list {
+    list-style-type: none;
+    padding-left: 0; 
+}
+
+#toc-list li {
+    margin-left: 0;
+}
+
+#toc-list a {
+    text-decoration: none;
+    color: blue;
+}
+
+#toc-list a:hover {
+    text-decoration: underline;
+}
+
+
+article h1 {
+    font-size: 2em;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+article h2 {
+    font-size: 1.5em;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+article h3 {
+    font-size: 1.2em;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.content {
+    display: none;
+}
